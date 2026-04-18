@@ -27,7 +27,7 @@ I am a technically proficient professional and **B.S. in Computer Science** grad
 
 #### **Full-Stack Portfolio & Blog (Hybrid-Agile Capstone)**
 *   Developed a dynamic, responsive web application using **React** and **Tailwind CSS**, integrated with a **Strapi** headless CMS via **GraphQL** API calls.
-*   Managed the project over 14 weeks (6 two-week sprints) using a **Hybrid-Agile** framework, validating functionalities through **E2E and User Acceptance Testing (UAT)**.
+*   Managed the project over 14 weeks (7 two-week sprints) using a **Hybrid-Agile** framework, validating functionalities through **E2E and User Acceptance Testing (UAT)**.
 *   **Outcome:** Optimized for security, performance, and cross-device scalability.
 
 #### **Enterprise Home-Lab & Network Security Environment**
